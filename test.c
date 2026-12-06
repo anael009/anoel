@@ -5,4 +5,10 @@
 ** gg
 */
 
-coucou2
+#include <stdio.h>
+
+int main(void)
+{
+    printf("hello World!");
+    return 0;
+}
